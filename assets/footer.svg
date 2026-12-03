@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="Footer wave">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="0.5" stop-color="#3fb950"/><stop offset="1" stop-color="#d29922"/></linearGradient>
+<clipPath id="k"><rect width="900" height="110" rx="14"/></clipPath></defs>
+<rect width="900" height="110" rx="14" fill="#0d1117" stroke="#30363d"/>
+<g fill="url(#g)" clip-path="url(#k)">
+<path opacity="0.25" d="M0 72 Q 112 42 225 72 T 450 72 T 675 72 T 900 72 T 1125 72 T 1350 72 T 1575 72 T 1800 72 V110 H0Z"><animateTransform attributeName="transform" type="translate" values="0,0;-450,0" dur="9s" repeatCount="indefinite"/></path>
+<path opacity="0.4" d="M0 84 Q 112 59 225 84 T 450 84 T 675 84 T 900 84 T 1125 84 T 1350 84 T 1575 84 T 1800 84 V110 H0Z"><animateTransform attributeName="transform" type="translate" values="-450,0;0,0" dur="7s" repeatCount="indefinite"/></path>
+</g>
+<text x="450" y="44" text-anchor="middle" style="font:700 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3">Building in public. Feedback and sample footage welcome.</text>
+</svg>

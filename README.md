@@ -2,6 +2,14 @@
 
 Founder, Mansitra (https://www.mansitra.in). BCA student, Gandhinagar. I build full-stack and AI projects, mostly in Python, TypeScript and JavaScript, and now learning Rust.
 
+## Tools I use
+<p align="center"><img src="assets/stack.svg" alt="Python, TypeScript, JavaScript, Flutter, OpenCV, Rust (learning)" width="900"></p>
+
+## Highlights
+<p align="center"><img src="assets/stats.svg" alt="Highlights" width="900"></p>
+
+Numbers come from the test suites and load test described in each repo (the req/s figure is an in-memory, local run, not production traffic).
+
 ## Open source
 - [storytold/craft-anything](https://github.com/storytold/craft-anything): 3 merged PRs ([#854](https://github.com/storytold/craft-anything/pull/854), [#1040](https://github.com/storytold/craft-anything/pull/1040), [#1099](https://github.com/storytold/craft-anything/pull/1099))
 - [brianrisk/SYNTHBLAST-threejs-game](https://github.com/brianrisk/SYNTHBLAST-threejs-game): 1 merged PR ([#5](https://github.com/brianrisk/SYNTHBLAST-threejs-game/pull/5)), fixing angle clamping and audio interruption
@@ -21,5 +29,12 @@ Founder, Mansitra (https://www.mansitra.in). BCA student, Gandhinagar. I build f
 - [VidPulse AI](https://github.com/yashpatadiya1724-cmyk/vidpulse-ai): video hook and retention scoring with OpenCV. 13 tests pass, CI green.
 - [linkedin-github-autoposter](https://github.com/yashpatadiya1724-cmyk/linkedin-github-autoposter): drafts LinkedIn posts from GitHub activity and publishes them after approval via a GitHub issue label. Unit tests run offline.
 - [CipherNest](https://github.com/yashpatadiya1724-cmyk/ciphernest-v3-railway): encrypted credential vault (AES-256-GCM, TOTP 2FA). 2 test suites pass, CI green.
+
+## Currently
+- Building [HandCheck](https://github.com/yashpatadiya1724-cmyk/handcheck) and learning Rust along the way.
+- Looking for: honest feedback, and anonymized first-person video clips to test HandCheck on (it runs offline, nothing leaves your machine).
+- Next: hand/face detection for HandCheck, and better blur and shake checks.
+
+<p align="center"><img src="assets/footer.svg" alt="Building in public" width="900"></p>
 
 Contact: [LinkedIn](https://www.linkedin.com/in/yash-patadiya-973161272/) · [YouTube](https://youtube.com/@buildwithyaarlog.exe01)

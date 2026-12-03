@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="Tech stack: Python, TypeScript, JavaScript, Flutter, OpenCV, Rust (learning)">
+<style>.c{font:600 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace} .h{font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8b949e;letter-spacing:2px}</style>
+<rect width="900" height="110" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="30" y="28" class="h">TOOLS I BUILD WITH</text>
+<g opacity="0" transform="translate(30,40)">
+  <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.00s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="30,58;30,40" dur="0.5s" begin="0.00s" fill="freeze"/>
+  <g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="3.0s" begin="1.00s" repeatCount="indefinite"/>
+  <rect width="103" height="40" rx="20" fill="#3fb950" fill-opacity="0.12" stroke="#3fb950"/>
+  <circle cx="22" cy="20" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="38" y="25" class="c" fill="#e6edf3">Python</text></g></g><g opacity="0" transform="translate(145,40)">
+  <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.15s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="145,58;145,40" dur="0.5s" begin="0.15s" fill="freeze"/>
+  <g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="3.4s" begin="1.15s" repeatCount="indefinite"/>
+  <rect width="138" height="40" rx="20" fill="#58a6ff" fill-opacity="0.12" stroke="#58a6ff"/>
+  <circle cx="22" cy="20" r="5" fill="#58a6ff"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="38" y="25" class="c" fill="#e6edf3">TypeScript</text></g></g><g opacity="0" transform="translate(295,40)">
+  <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.30s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="295,58;295,40" dur="0.5s" begin="0.30s" fill="freeze"/>
+  <g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="3.8s" begin="1.30s" repeatCount="indefinite"/>
+  <rect width="138" height="40" rx="20" fill="#d29922" fill-opacity="0.12" stroke="#d29922"/>
+  <circle cx="22" cy="20" r="5" fill="#d29922"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="38" y="25" class="c" fill="#e6edf3">JavaScript</text></g></g><g opacity="0" transform="translate(445,40)">
+  <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.45s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="445,58;445,40" dur="0.5s" begin="0.45s" fill="freeze"/>
+  <g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="4.2s" begin="1.45s" repeatCount="indefinite"/>
+  <rect width="112" height="40" rx="20" fill="#39c5cf" fill-opacity="0.12" stroke="#39c5cf"/>
+  <circle cx="22" cy="20" r="5" fill="#39c5cf"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="38" y="25" class="c" fill="#e6edf3">Flutter</text></g></g><g opacity="0" transform="translate(569,40)">
+  <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.60s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="569,58;569,40" dur="0.5s" begin="0.60s" fill="freeze"/>
+  <g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="4.6s" begin="1.60s" repeatCount="indefinite"/>
+  <rect width="103" height="40" rx="20" fill="#bc8cff" fill-opacity="0.12" stroke="#bc8cff"/>
+  <circle cx="22" cy="20" r="5" fill="#bc8cff"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="38" y="25" class="c" fill="#e6edf3">OpenCV</text></g></g><g opacity="0" transform="translate(684,40)">
+  <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.75s" fill="freeze"/>
+  <animateTransform attributeName="transform" type="translate" values="684,58;684,40" dur="0.5s" begin="0.75s" fill="freeze"/>
+  <g><animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="5.0s" begin="1.75s" repeatCount="indefinite"/>
+  <rect width="181" height="40" rx="20" fill="#f0883e" fill-opacity="0.12" stroke="#f0883e" stroke-dasharray="5 4"/>
+  <circle cx="22" cy="20" r="5" fill="#f0883e"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="38" y="25" class="c" fill="#e6edf3">Rust (learning)</text></g></g>
+</svg>

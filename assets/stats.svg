@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170" role="img" aria-label="Highlights: 4 merged PRs, 14 test suites, 3700 req/s, 20 tests">
+<style>.n{font:800 36px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace} .l{font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3} .s{font:400 10.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8b949e}</style>
+<rect width="900" height="170" rx="14" fill="#0d1117" stroke="#30363d"/>
+<g opacity="0" transform="translate(20,20)">
+ <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.0s" fill="freeze"/>
+ <animateTransform attributeName="transform" type="translate" values="20,40;20,20" dur="0.6s" begin="0.0s" fill="freeze"/>
+ <rect width="200" height="130" rx="12" fill="#161b22" stroke="#30363d"/>
+ <rect width="0" height="4" rx="2" fill="#3fb950"><animate attributeName="width" values="0;200" dur="1s" begin="0.3s" fill="freeze"/></rect>
+ <text x="18" y="62" class="n" fill="#3fb950">4</text>
+ <text x="18" y="88" class="l">merged open-source PRs</text>
+ <text x="18" y="108" class="s">craft-anything, SYNTHBLAST</text></g><g opacity="0" transform="translate(240,20)">
+ <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.2s" fill="freeze"/>
+ <animateTransform attributeName="transform" type="translate" values="240,40;240,20" dur="0.6s" begin="0.2s" fill="freeze"/>
+ <rect width="200" height="130" rx="12" fill="#161b22" stroke="#30363d"/>
+ <rect width="0" height="4" rx="2" fill="#58a6ff"><animate attributeName="width" values="0;200" dur="1s" begin="0.5s" fill="freeze"/></rect>
+ <text x="18" y="62" class="n" fill="#58a6ff">14</text>
+ <text x="18" y="88" class="l">test suites</text>
+ <text x="18" y="108" class="s">OPD (MediQ), CI green</text></g><g opacity="0" transform="translate(460,20)">
+ <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.4s" fill="freeze"/>
+ <animateTransform attributeName="transform" type="translate" values="460,40;460,20" dur="0.6s" begin="0.4s" fill="freeze"/>
+ <rect width="200" height="130" rx="12" fill="#161b22" stroke="#30363d"/>
+ <rect width="0" height="4" rx="2" fill="#d29922"><animate attributeName="width" values="0;200" dur="1s" begin="0.7s" fill="freeze"/></rect>
+ <text x="18" y="62" class="n" fill="#d29922">~3,700</text>
+ <text x="18" y="88" class="l">req/s token endpoint</text>
+ <text x="18" y="108" class="s">OPD, in-memory, local</text></g><g opacity="0" transform="translate(680,20)">
+ <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.6s" fill="freeze"/>
+ <animateTransform attributeName="transform" type="translate" values="680,40;680,20" dur="0.6s" begin="0.6s" fill="freeze"/>
+ <rect width="200" height="130" rx="12" fill="#161b22" stroke="#30363d"/>
+ <rect width="0" height="4" rx="2" fill="#bc8cff"><animate attributeName="width" values="0;200" dur="1s" begin="0.9s" fill="freeze"/></rect>
+ <text x="18" y="62" class="n" fill="#bc8cff">20</text>
+ <text x="18" y="88" class="l">tests each</text>
+ <text x="18" y="108" class="s">PyCDN, Dharohar 4D</text></g>
+</svg>
