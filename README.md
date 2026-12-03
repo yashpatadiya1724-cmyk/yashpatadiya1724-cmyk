@@ -1,8 +1,15 @@
-# Yash Patadiya
+<p align="center"><img src="assets/header.svg" alt="Yash Patadiya" width="900"></p>
+
 Founder, Mansitra (https://www.mansitra.in). BCA student, Gandhinagar. I build full-stack and AI projects, mostly in Python, TypeScript and JavaScript, and now learning Rust.
 
 ## Open source
 - [storytold/craft-anything](https://github.com/storytold/craft-anything): 3 merged PRs ([#854](https://github.com/storytold/craft-anything/pull/854), [#1040](https://github.com/storytold/craft-anything/pull/1040), [#1099](https://github.com/storytold/craft-anything/pull/1099))
+- [brianrisk/SYNTHBLAST-threejs-game](https://github.com/brianrisk/SYNTHBLAST-threejs-game): 1 merged PR ([#5](https://github.com/brianrisk/SYNTHBLAST-threejs-game/pull/5)), fixing angle clamping and audio interruption
+
+## Now building
+<p align="center"><img src="assets/handcheck.svg" alt="HandCheck pipeline animation" width="900"></p>
+
+**[HandCheck](https://github.com/yashpatadiya1724-cmyk/handcheck)**: a Rust tool that checks first-person videos before they go into robot-training datasets. Looking for feedback and sample footage.
 
 ## Projects
 - [HandCheck](https://github.com/yashpatadiya1724-cmyk/handcheck) (Rust, MIT): offline quality checker for first-person robot-training videos. Flags dark or overexposed footage, black borders, frozen stretches and duplicates with PASS/REVIEW/FAIL and time ranges. Blur and shake checks are experimental; not yet validated on real worker footage.
