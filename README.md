@@ -1,10 +1,32 @@
 <p align="center"><img src="assets/hero.gif" alt="Yash Patadiya: AI and full-stack builder, learning Rust" width="900"></p>
 
-## About
-- Founder of [Mansitra](https://www.mansitra.in), a mental-wellness companion for students.
-- BCA student in Gandhinagar, Gujarat.
-- I build full-stack and AI projects, mostly in Python, TypeScript and JavaScript, and I am learning Rust.
-- Building in public: I publish test counts and known limits next to my projects.
+<p align="center"><img src="assets/pills.svg" alt="Stars, forks and followers (auto-updated)"></p>
+
+## Who am I?
+<table>
+<tr>
+<td width="300" align="center"><img src="assets/emblem.svg" alt="Animated viewfinder emblem" width="280"></td>
+<td valign="middle">
+
+I am **Yash Patadiya**, founder of [Mansitra](https://www.mansitra.in), a mental-wellness companion for students, and a BCA student in Gandhinagar, Gujarat.
+
+I build **full-stack and AI projects**, mostly in Python, TypeScript and JavaScript, and I am **learning Rust** by building [HandCheck](https://github.com/yashpatadiya1724-cmyk/handcheck), a quality checker for robot-training video.
+
+I like projects with tests, numbers and honest limits, so I publish all three next to the code.
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/yash-patadiya-973161272/"><img src="assets/btn_linkedin.svg" alt="LinkedIn" height="40"></a>
+<a href="https://youtube.com/@buildwithyaarlog.exe01"><img src="assets/btn_youtube.svg" alt="YouTube" height="40"></a>
+<a href="mailto:yashpatadiya1724@gmail.com"><img src="assets/btn_email.svg" alt="Email" height="40"></a>
+<a href="https://github.com/yashpatadiya1724-cmyk?tab=repositories"><img src="assets/btn_github.svg" alt="GitHub repositories" height="40"></a>
+</p>
+
+> [!NOTE]
+> Everything here is a work in progress. I publish test counts and known limits next to each project so you can judge them yourself.
 
 ## Tools I use
 <p align="center"><img src="assets/stack.svg" alt="Python, TypeScript, JavaScript, Flutter, OpenCV, Rust (learning)" width="900"></p>
@@ -56,4 +78,5 @@ Honest status: blur and shake checks are experimental and off by default, and it
 
 <p align="center"><img src="assets/footer.svg" alt="Building in public" width="900"></p>
 
-Contact: [LinkedIn](https://www.linkedin.com/in/yash-patadiya-973161272/) · [YouTube](https://youtube.com/@buildwithyaarlog.exe01) · yashpatadiya1724@gmail.com
+> [!IMPORTANT]
+> **Looking for sample footage:** if you have anonymized first-person video, even one minute, I would be glad to run HandCheck on it and tell you honestly what it gets right and wrong. Email or message me using the buttons above.

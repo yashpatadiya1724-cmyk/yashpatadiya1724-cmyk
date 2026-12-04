@@ -39,8 +39,25 @@ def collect(owner, token):
         "original_repos": len(own),
         "forks": len(repos) - len(own),
         "stars": sum(r["stargazers_count"] for r in own),
+        "forks_received": sum(r["forks_count"] for r in own),
         "langs": langs.most_common(5),
     }
+
+
+def render_pills(d):
+    items = [("STARS", d["stars"]), ("FORKS", d.get("forks_received", 0)), ("FOLLOWERS", d["followers"])]
+    x, out = 0, []
+    for lab, v in items:
+        lw, vw = len(lab) * 9 + 28, len(str(v)) * 10 + 28
+        out.append(f'<g transform="translate({x},0)"><rect width="{lw}" height="30" rx="4" fill="#ff1f3d"/>'
+                   f'<text x="{lw/2}" y="20" text-anchor="middle" class="l">{lab}</text>'
+                   f'<rect x="{lw}" width="{vw}" height="30" rx="4" fill="#0d0d12" stroke="#ff1f3d" stroke-opacity=".6"/>'
+                   f'<text x="{lw+vw/2}" y="20" text-anchor="middle" class="v">{v}</text></g>')
+        x += lw + vw + 14
+    w = x - 14
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="30" viewBox="0 0 {w} 30">'
+            f'<style>.l{{font:800 12px {F};fill:#fff;letter-spacing:1px}}.v{{font:800 13px {F};fill:#f3f4f6}}</style>'
+            + "".join(out) + "</svg>")
 
 
 def render(d):
@@ -84,4 +101,6 @@ if __name__ == "__main__":
     fx = os.environ.get("STATS_FIXTURE")
     data = json.load(open(fx)) if fx else collect(owner, os.environ.get("GITHUB_TOKEN"))
     open(out, "w").write(render(data))
+    if len(sys.argv) > 3:
+        open(sys.argv[3], "w").write(render_pills(data))
     print("wrote", out, data)

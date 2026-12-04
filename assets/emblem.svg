@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="Animated viewfinder emblem">
+<defs><radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff1f3d" stop-opacity=".35"/><stop offset="1" stop-color="#ff1f3d" stop-opacity="0"/></radialGradient>
+<radialGradient id="c"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#9fd8ff"/><stop offset="1" stop-color="#9fd8ff" stop-opacity="0"/></radialGradient></defs>
+<circle cx="150" cy="150" r="140" fill="url(#g)"><animate attributeName="r" values="130;145;130" dur="4s" repeatCount="indefinite"/></circle>
+<g transform="translate(150 150)">
+<circle r="120" fill="none" stroke="#c9d1da" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 9"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></circle>
+<circle r="100" fill="none" stroke="#ff1f3d" stroke-width="3" stroke-dasharray="90 40 20 40"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="12s" repeatCount="indefinite"/></circle>
+<g stroke="#c9d1da" stroke-width="3" fill="none" stroke-linecap="round"><path d="M-90 -60V-90H-60M60 -90H90V-60M90 60V90H60M-60 90H-90V60"/></g>
+<g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/><path d="M0 -70 L18 -38 L-18 -38Z" fill="#ff1f3d" fill-opacity=".85" transform="rotate(0)"/><path d="M0 -70 L18 -38 L-18 -38Z" fill="#ff1f3d" fill-opacity=".85" transform="rotate(60)"/><path d="M0 -70 L18 -38 L-18 -38Z" fill="#ff1f3d" fill-opacity=".85" transform="rotate(120)"/><path d="M0 -70 L18 -38 L-18 -38Z" fill="#ff1f3d" fill-opacity=".85" transform="rotate(180)"/><path d="M0 -70 L18 -38 L-18 -38Z" fill="#ff1f3d" fill-opacity=".85" transform="rotate(240)"/><path d="M0 -70 L18 -38 L-18 -38Z" fill="#ff1f3d" fill-opacity=".85" transform="rotate(300)"/></g>
+<circle r="30" fill="#050507" stroke="#ff1f3d" stroke-width="2"/>
+<circle r="14" fill="url(#c)"><animate attributeName="r" values="10;16;10" dur="2s" repeatCount="indefinite"/></circle>
+<path d="M-140 0H-110M110 0H140M0 -140V-110M0 110V140" stroke="#c9d1da" stroke-width="2" stroke-opacity=".7"/>
+<rect x="-110" width="220" height="2" fill="#fff" fill-opacity=".8"><animate attributeName="y" values="-100;100;-100" dur="6s" repeatCount="indefinite"/></rect>
+</g></svg>
