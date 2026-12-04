@@ -1,10 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="Footer wave">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff1f3d"/><stop offset="0.5" stop-color="#c9d1da"/><stop offset="1" stop-color="#ff1f3d"/></linearGradient>
-<clipPath id="k"><rect width="900" height="110" rx="14"/></clipPath></defs>
-<rect width="900" height="110" rx="16" fill="#050507" stroke="#ff1f3d" stroke-opacity=".45"/>
-<g fill="url(#g)" clip-path="url(#k)">
-<path opacity="0.25" d="M0 72 Q 112 42 225 72 T 450 72 T 675 72 T 900 72 T 1125 72 T 1350 72 T 1575 72 T 1800 72 V110 H0Z"><animateTransform attributeName="transform" type="translate" values="0,0;-450,0" dur="9s" repeatCount="indefinite"/></path>
-<path opacity="0.4" d="M0 84 Q 112 59 225 84 T 450 84 T 675 84 T 900 84 T 1125 84 T 1350 84 T 1575 84 T 1800 84 V110 H0Z"><animateTransform attributeName="transform" type="translate" values="-450,0;0,0" dur="7s" repeatCount="indefinite"/></path>
-</g>
-<text x="450" y="44" text-anchor="middle" style="font:700 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#f3f4f6">Building in public. Feedback and sample footage welcome.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="Building in public">
+  <defs>
+    <pattern id="htf" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ff1f3d" fill-opacity="0.2"/>
+    </pattern>
+    <clipPath id="kf"><rect width="900" height="110"/></clipPath>
+  </defs>
+  <rect width="900" height="110" fill="#000000"/>
+  <rect width="900" height="110" fill="url(#htf)"/>
+  <g fill="#ff1f3d" clip-path="url(#kf)">
+    <path opacity="0.3" d="M0 74 Q 112 46 225 74 T 450 74 T 675 74 T 900 74 T 1125 74 T 1350 74 T 1575 74 T 1800 74 V110 H0Z">
+      <animateTransform attributeName="transform" type="translate" values="0,0;-450,0" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path opacity="0.6" d="M0 86 Q 112 62 225 86 T 450 86 T 675 86 T 900 86 T 1125 86 T 1350 86 T 1575 86 T 1800 86 V110 H0Z">
+      <animateTransform attributeName="transform" type="translate" values="-450,0;0,0" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <rect x="2" y="2" width="896" height="106" fill="none" stroke="#ff1f3d" stroke-width="3"/>
+  <polygon points="0,0 24,0 0,24" fill="#ff1f3d"/>
+  <polygon points="900,110 876,110 900,86" fill="#ff1f3d"/>
+  <text x="450" y="46" text-anchor="middle" style="font:900 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#f3f4f6;letter-spacing:1.5px">BUILDING IN PUBLIC · FEEDBACK &amp; SAMPLE FOOTAGE WELCOME</text>
 </svg>

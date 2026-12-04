@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="40" viewBox="0 0 150 40" role="img" aria-label="YOUTUBE">
-<defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#ff1f3d"/><stop offset="1" stop-color="#a30f26"/></linearGradient></defs>
-<rect width="150" height="40" rx="8" fill="url(#b)"/><rect x=".5" y=".5" width="149" height="39" rx="8" fill="none" stroke="#ffffff" stroke-opacity=".25"/>
-<rect x="-60" width="40" height="40" fill="#fff" fill-opacity=".18" transform="skewX(-20)"><animate attributeName="x" values="-60;190" dur="3.5s" repeatCount="indefinite"/></rect>
-<text x="75.0" y="25" text-anchor="middle" style="font:800 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;fill:#fff;letter-spacing:1.5px">YOUTUBE</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="46" viewBox="0 0 176 46" role="img" aria-label="YOUTUBE">
+  <defs>
+    <pattern id="htb" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#000000" fill-opacity="0.2"/>
+    </pattern>
+  </defs>
+  <rect x="4" y="4" width="168" height="38" fill="#000000"/>
+  <rect x="0" y="0" width="168" height="38" fill="#ff1f3d" stroke="#000000" stroke-width="2.5"/>
+  <rect x="118" y="0" width="50" height="38" fill="url(#htb)"/>
+  <g transform="translate(14,9)" fill="#f3f4f6"><rect x="1" y="3" width="20" height="14" rx="3" fill="none" stroke="#f3f4f6" stroke-width="2"/><polygon points="9,7 15,10 9,13" fill="#f3f4f6"/></g>
+  <text x="100" y="25" text-anchor="middle" style="font:900 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#f3f4f6;letter-spacing:1.5px">YOUTUBE</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Featured project: HandCheck">
+  <defs>
+    <pattern id="htc" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#000000" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect x="6" y="6" width="888" height="228" fill="#000000"/>
+  <rect x="2" y="2" width="888" height="228" fill="#ff1f3d" stroke="#000000" stroke-width="4"/>
+  <rect x="2" y="2" width="888" height="228" fill="url(#htc)"/>
+  <polygon points="2,2 44,2 2,44" fill="#000000"/>
+  <polygon points="890,230 848,230 890,188" fill="#000000"/>
+
+  <!-- Header row -->
+  <text x="28" y="48" style="font:900 34px 'Impact','Arial Black','Trebuchet MS',sans-serif;fill:#000000;letter-spacing:2px">HANDCHECK</text>
+  <text x="25" y="45" style="font:900 34px 'Impact','Arial Black','Trebuchet MS',sans-serif;fill:#f3f4f6;letter-spacing:2px">HANDCHECK</text>
+
+  <rect x="240" y="20" width="76" height="26" fill="#000000"/>
+  <text x="278" y="37" text-anchor="middle" style="font:800 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#f3f4f6">RUST</text>
+  <rect x="324" y="20" width="64" height="26" fill="#000000"/>
+  <text x="356" y="37" text-anchor="middle" style="font:800 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#f3f4f6">MIT</text>
+  <rect x="396" y="20" width="110" height="26" fill="#f3f4f6" stroke="#000000" stroke-width="2"/>
+  <text x="451" y="37" text-anchor="middle" style="font:900 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#000000">100% OFFLINE</text>
+
+  <text x="26" y="76" style="font:700 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#f3f4f6">Offline quality checker for first-person robot-training videos. Flags dark/overexposed</text>
+  <text x="26" y="96" style="font:700 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#f3f4f6">footage, black borders, frozen stretches &amp; duplicates -> PASS / REVIEW / FAIL verdicts.</text>
+
+  <!-- Real metrics boxes -->
+  <g transform="translate(26,114)">
+    <rect x="3" y="3" width="202" height="62" fill="#000000"/>
+    <rect width="202" height="62" fill="#f3f4f6" stroke="#000000" stroke-width="2.5"/>
+    <text x="12" y="22" style="font:900 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#ff1f3d">DARKNESS (SYNTHETIC)</text>
+    <text x="12" y="46" style="font:900 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#000000">TP 8 / FP 0 / FN 0</text>
+  </g>
+  <g transform="translate(244,114)">
+    <rect x="3" y="3" width="202" height="62" fill="#000000"/>
+    <rect width="202" height="62" fill="#f3f4f6" stroke="#000000" stroke-width="2.5"/>
+    <text x="12" y="22" style="font:900 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#ff1f3d">OVEREXPOSURE</text>
+    <text x="12" y="46" style="font:900 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#000000">TP 4 / FP 0 / FN 0</text>
+  </g>
+  <g transform="translate(462,114)">
+    <rect x="3" y="3" width="202" height="62" fill="#000000"/>
+    <rect width="202" height="62" fill="#f3f4f6" stroke="#000000" stroke-width="2.5"/>
+    <text x="12" y="22" style="font:900 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#ff1f3d">IDLE / FROZEN</text>
+    <text x="12" y="46" style="font:900 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#000000">71.4% P / 90.9% R</text>
+  </g>
+  <g transform="translate(680,114)">
+    <rect x="3" y="3" width="188" height="62" fill="#000000"/>
+    <rect width="188" height="62" fill="#000000" stroke="#f3f4f6" stroke-width="2"/>
+    <text x="12" y="22" style="font:900 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#ff1f3d">BLUR &amp; SHAKE</text>
+    <text x="12" y="46" style="font:800 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#c9d1da">EXPERIMENTAL (OFF)</text>
+  </g>
+
+  <!-- Honest limit bar -->
+  <rect x="26" y="190" width="842" height="28" fill="#000000"/>
+  <text x="38" y="209" style="font:700 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#c9d1da">HONEST LIMIT: Not yet validated on real worker footage. Blur (12.5% R) &amp; shake (16.7% P) off by default.</text>
+</svg>
