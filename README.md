@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header.svg" alt="Yash Patadiya" width="900"></p>
+<p align="center"><img src="assets/hero.gif" alt="Yash Patadiya: AI and full-stack builder, learning Rust" width="900"></p>
 
 ## About
 - Founder of [Mansitra](https://www.mansitra.in), a mental-wellness companion for students.
@@ -29,7 +29,11 @@ The req/s figure is an in-memory, local run, not production traffic. Test counts
 - [brianrisk/SYNTHBLAST-threejs-game](https://github.com/brianrisk/SYNTHBLAST-threejs-game): 1 merged PR ([#5](https://github.com/brianrisk/SYNTHBLAST-threejs-game/pull/5)), fixing angle clamping and audio interruption
 
 ## Now building
-<p align="center"><img src="assets/handcheck.svg" alt="HandCheck pipeline animation" width="900"></p>
+<p align="center"><img src="assets/pipeline.gif" alt="HandCheck pipeline: video, ffmpeg frames, checks, verdict" width="900"></p>
+
+A real run on synthetic test clips (output copied from the tool, not mocked):
+
+<p align="center"><img src="assets/terminal.gif" alt="HandCheck terminal run on 7 test clips" width="900"></p>
 
 **[HandCheck](https://github.com/yashpatadiya1724-cmyk/handcheck)** (Rust, MIT): an offline quality checker for first-person videos headed into robot-training datasets. It flags dark or overexposed footage, black borders, frozen stretches and duplicate clips, and gives each video PASS, REVIEW or FAIL with exact time ranges. Nothing is uploaded.
 
