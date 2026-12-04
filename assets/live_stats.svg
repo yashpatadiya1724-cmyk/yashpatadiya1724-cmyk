@@ -1,3 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="Live stats appear after the first GitHub Actions run (updates daily).">
-<rect width="900" height="120" rx="14" fill="#0d1117" stroke="#30363d"/>
-<text x="450" y="65" text-anchor="middle" style="font:400 14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8b949e">Live stats appear after the first GitHub Actions run (updates daily).</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Live GitHub stats">
+<style>.n{font:800 28px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace} .s{font:400 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8b949e} .h{font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#8b949e;letter-spacing:2px}</style>
+<rect width="900" height="240" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="32" class="h">LIVE GITHUB STATS</text>
+<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.00s" fill="freeze"/>
+ <rect x="24" y="50" width="196" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+ <text x="40" y="88" class="n" fill="#58a6ff">57</text>
+ <text x="40" y="105" class="s">public repos</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.15s" fill="freeze"/>
+ <rect x="238" y="50" width="196" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+ <text x="254" y="88" class="n" fill="#3fb950">34</text>
+ <text x="254" y="105" class="s">original (not forks)</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.30s" fill="freeze"/>
+ <rect x="452" y="50" width="196" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+ <text x="468" y="88" class="n" fill="#d29922">47</text>
+ <text x="468" y="105" class="s">stars received</text></g><g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.45s" fill="freeze"/>
+ <rect x="666" y="50" width="196" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
+ <text x="682" y="88" class="n" fill="#bc8cff">10</text>
+ <text x="682" y="105" class="s">followers</text></g>
+<text x="24" y="142" class="s">Languages (by number of original repos)</text>
+<clipPath id="lc"><rect x="24" y="152" width="852" height="12" rx="6"/></clipPath>
+<g clip-path="url(#lc)"><rect x="24.0" y="152" width="319.5" height="12" fill="#58a6ff" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.60s" fill="freeze"/></rect><rect x="343.5" y="152" width="239.6" height="12" fill="#3fb950" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.75s" fill="freeze"/></rect><rect x="583.1" y="152" width="186.4" height="12" fill="#d29922" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.90s" fill="freeze"/></rect><rect x="769.5" y="152" width="79.9" height="12" fill="#bc8cff" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.05s" fill="freeze"/></rect><rect x="849.4" y="152" width="26.6" height="12" fill="#f0883e" opacity="0"><animate attributeName="opacity" values="0;1" dur="0.4s" begin="1.20s" fill="freeze"/></rect></g>
+<circle cx="29" cy="190" r="5" fill="#58a6ff"/><text x="40" y="194" class="s">JavaScript 38%</text><circle cx="201" cy="190" r="5" fill="#3fb950"/><text x="212" y="194" class="s">TypeScript 28%</text><circle cx="373" cy="190" r="5" fill="#d29922"/><text x="384" y="194" class="s">Python 22%</text><circle cx="545" cy="190" r="5" fill="#bc8cff"/><text x="556" y="194" class="s">HTML 9%</text><circle cx="717" cy="190" r="5" fill="#f0883e"/><text x="728" y="194" class="s">Rust 3%</text>
+<text x="876" y="226" text-anchor="end" class="s">auto-updated daily by GitHub Actions · 2026-12-04 UTC</text>
+</svg>
