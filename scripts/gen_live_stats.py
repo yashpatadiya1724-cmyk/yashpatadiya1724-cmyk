@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from html import escape
 
 F = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
-COLORS = ["#22d3ee", "#34d399", "#fbbf24", "#a78bfa", "#fb923c"]
+COLORS = ["#ff1f3d", "#9fd8ff", "#ffb020", "#c9d1da", "#ff6b4a"]
 
 
 def api(path, token):
@@ -50,7 +50,7 @@ def render(d):
     for i, (label, val) in enumerate(tiles):
         x = 24 + i * 214
         t.append(f'''<g opacity="0"><animate attributeName="opacity" values="0;1" dur="0.5s" begin="{0.15*i:.2f}s" fill="freeze"/>
- <rect x="{x}" y="50" width="196" height="64" rx="10" fill="#131c33" stroke="#26324f"/>
+ <rect x="{x}" y="50" width="196" height="64" rx="10" fill="#0d0d12" stroke="#3a1018"/>
  <text x="{x+16}" y="88" class="n" fill="{COLORS[i]}">{val}</text>
  <text x="{x+16}" y="105" class="s">{escape(label)}</text></g>''')
     total = sum(c for _, c in d["langs"]) or 1
@@ -67,8 +67,8 @@ def render(d):
                    f'<text x="{lx+16}" y="194" class="s">{escape(name)} {pct:.0f}%</text>')
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Live GitHub stats">
-<style>.n{{font:800 28px {F}}} .s{{font:400 12px {F};fill:#94a3b8}} .h{{font:700 13px {F};fill:#94a3b8;letter-spacing:2px}}</style>
-<rect width="900" height="240" rx="16" fill="#0b1020" stroke="#a78bfa" stroke-opacity=".5"/>
+<style>.n{{font:800 28px {F}}} .s{{font:400 12px {F};fill:#8a8f98}} .h{{font:700 13px {F};fill:#8a8f98;letter-spacing:2px}}</style>
+<rect width="900" height="240" rx="16" fill="#050507" stroke="#ff1f3d" stroke-opacity=".45"/>
 <text x="24" y="32" class="h">LIVE GITHUB STATS</text>
 {''.join(t)}
 <text x="24" y="142" class="s">Languages (by number of original repos)</text>

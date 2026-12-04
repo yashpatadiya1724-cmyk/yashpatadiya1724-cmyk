@@ -28,8 +28,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=%2322d3ee&color_dots=%23ebedf0,%23a5f3fc,%2367e8f9,%2322d3ee,%230891b2
-            dist/snake-dark.svg?palette=github-dark&color_snake=%23f472b6&color_dots=%23131c33,%23164e63,%230e7490,%2322d3ee,%23a5f3fc
+            dist/snake.svg?color_snake=%23ff1f3d&color_dots=%23ebedf0,%23ffc1cb,%23ff7a8f,%23ff1f3d,%237f0e1a
+            dist/snake-dark.svg?palette=github-dark&color_snake=%23ff1f3d&color_dots=%230d0d12,%23450a12,%23850f1f,%23d4152e,%23ff4d6d
 
       - name: Commit changes
         run: |
