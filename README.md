@@ -16,10 +16,10 @@
       <img src="assets/art/mascot_who.png" alt="Original camera-eye robot head mascot" width="270">
     </td>
     <td valign="middle">
-      <p align="justify">
+      <p align="left">
         I am <strong>Yash Patadiya</strong>, founder of <a href="https://www.mansitra.in">Mansitra</a>, a mental-wellness companion for students, and a BCA student in Gandhinagar, Gujarat.
       </p>
-      <p align="justify">
+      <p align="left">
         I build full-stack and AI projects—mostly in Python, TypeScript, and JavaScript—and I am <strong>learning Rust</strong> by building <a href="https://github.com/yashpatadiya1724-cmyk/handcheck">HandCheck</a>, an offline quality checker for first-person robot-training video.
       </p>
     </td>
@@ -66,7 +66,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/pipeline.gif" alt="HandCheck pipeline: video, ffmpeg frames, checks, verdict" width="900">
+  <img src="assets/pipeline.svg" alt="HandCheck pipeline: video, ffmpeg frames, checks, PASS" width="900">
 </p>
 
 <p align="center">
@@ -74,7 +74,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/terminal.gif" alt="HandCheck terminal run on test clips" width="900">
+  <img src="assets/terminal.svg" alt="HandCheck terminal run on test clips" width="900">
 </p>
 
 <p align="center">
