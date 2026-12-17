@@ -19,6 +19,11 @@
       <p align="left">
         I am <strong>Yash Patadiya</strong>, founder of <a href="https://www.mansitra.in">Mansitra</a>, a mental-wellness companion for students, and a BCA student in Gandhinagar, Gujarat.
       </p>
+      
+<p align="left">
+  Portfolio: <a href="https://yashpatadiya.is-a.dev">yashpatadiya.is-a.dev</a>
+</p>
+
       <p align="left">
         I build full-stack and AI projects—mostly in Python, TypeScript, and JavaScript—and I am <strong>learning Rust</strong> by building <a href="https://github.com/yashpatadiya1724-cmyk/handcheck">HandCheck</a>, an offline quality checker for first-person robot-training video.
       </p>
