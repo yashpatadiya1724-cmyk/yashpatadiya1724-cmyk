@@ -19,10 +19,9 @@
       <p align="left">
         I am <strong>Yash Patadiya</strong>, founder of <a href="https://www.mansitra.in">Mansitra</a>, a mental-wellness companion for students, and a BCA student in Gandhinagar, Gujarat.
       </p>
-      
-<p align="left">
-  Portfolio: <a href="https://yashpatadiya.is-a.dev">yashpatadiya.is-a.dev</a>
-</p>
+      <p align="left">
+        <strong>Portfolio:</strong> <a href="https://yashpatadiya.is-a.dev">yashpatadiya.is-a.dev</a> &middot; <strong>Startup:</strong> <a href="https://www.mansitra.in">mansitra.in</a>
+      </p>
 
       <p align="left">
         I build full-stack and AI projects—mostly in Python, TypeScript, and JavaScript—and I am <strong>learning Rust</strong> by building <a href="https://github.com/yashpatadiya1724-cmyk/handcheck">HandCheck</a>, an offline quality checker for first-person robot-training video.
@@ -39,6 +38,10 @@
   <a href="https://www.linkedin.com/in/yash-patadiya-973161272/"><img src="assets/btn_linkedin.svg" alt="LinkedIn" height="46"></a>
   <a href="https://youtube.com/@buildwithyaarlog.exe01"><img src="assets/btn_youtube.svg" alt="YouTube" height="46"></a>
   <a href="mailto:yashpatadiya1724@gmail.com"><img src="assets/btn_email.svg" alt="Gmail" height="46"></a>
+</p>
+
+<p align="center">
+  <strong>Portfolio:</strong> <a href="https://yashpatadiya.is-a.dev">yashpatadiya.is-a.dev</a> &middot; <strong>Mansitra:</strong> <a href="https://www.mansitra.in">mansitra.in</a>
 </p>
 
 > [!CAUTION]
